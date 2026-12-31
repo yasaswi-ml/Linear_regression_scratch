@@ -44,9 +44,10 @@ Each project folder below is self-contained and includes **its own dedicated `RE
    cd Linear_regression_scratch
    ```
 
-2. **Install required libraries:**
+2. **Install requirements.txt:**
    ```bash
-   pip install numpy pandas matplotlib seaborn jupyter
+   pip install -r requirements.txt
+
    ```
 
 3. **Explore a project:**
